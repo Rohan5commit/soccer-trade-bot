@@ -1,15 +1,9 @@
 {
   "bankroll": 430.41,
-  "start_of_day": 404.33,
-  "session_start": "2026-11-28T06:27:48.588917+05:30",
-  "total_pnl": 26.08,
+  "start_of_day": 430.41,
+  "session_start": "2026-11-28T20:24:44.139186+05:30",
+  "total_pnl": 0.0,
   "sessions": [
-    {
-      "match": "Dortmund vs Real Betis",
-      "trades": 1,
-      "pnl": 9.0,
-      "time": "2026-11-05T03:27:30.403261+05:30"
-    },
     {
       "match": "Milan vs Ferencvarosi",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": 26.08,
       "time": "2026-11-28T06:27:48.588988+05:30"
+    },
+    {
+      "match": "Samsunspor vs Genclerbirligi",
+      "trades": 0,
+      "pnl": 0.0,
+      "time": "2026-11-28T20:24:44.139254+05:30"
     }
   ],
-  "last_updated": "2026-11-28T06:27:48.588926+05:30",
-  "last_match": "Fluminense vs Cruzeiro"
+  "last_updated": "2026-11-28T20:24:44.139194+05:30",
+  "last_match": "Samsunspor vs Genclerbirligi"
 }
