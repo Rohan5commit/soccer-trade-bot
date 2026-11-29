@@ -1,15 +1,9 @@
 {
-  "bankroll": 430.41,
+  "bankroll": 451.48,
   "start_of_day": 430.41,
-  "session_start": "2026-11-29T01:55:56.014926+05:30",
-  "total_pnl": 0.0,
+  "session_start": "2026-11-29T17:57:48.674175+05:30",
+  "total_pnl": 21.07,
   "sessions": [
-    {
-      "match": "Alkmaar vs Juventus",
-      "trades": 1,
-      "pnl": 7.2,
-      "time": "2026-11-06T03:27:39.287497+05:30"
-    },
     {
       "match": "Al-Fateh vs Al-Riyadh",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 0,
       "pnl": 0.0,
       "time": "2026-11-29T01:55:56.015047+05:30"
+    },
+    {
+      "match": "Corum vs Kocaeli",
+      "trades": 1,
+      "pnl": 21.07,
+      "time": "2026-11-29T17:57:48.674277+05:30"
     }
   ],
-  "last_updated": "2026-11-29T01:55:56.014939+05:30",
-  "last_match": "Charlotte vs Chicago Fire"
+  "last_updated": "2026-11-29T17:57:48.674188+05:30",
+  "last_match": "Corum vs Kocaeli"
 }
