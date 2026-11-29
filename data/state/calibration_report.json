@@ -1,26 +1,26 @@
 {
-  "match": "Corum vs Kocaeli",
-  "time": "2026-11-29T17:57:48.675124+05:30",
+  "match": "Zwolle vs Alkmaar",
+  "time": "2026-11-29T23:09:54.579600+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-11-29T16:21:58.509903+05:30",
-      "ticker": "KXSUPERLIGGAME-26NOV29CORKOC-KOC",
-      "outcome": "away",
-      "fill_price": 0.49,
-      "model_prob": 0.8,
-      "market_ask": 0.49,
-      "net_edge": 0.29000000000000004,
-      "count": 43,
-      "fee": 0.86,
-      "clock": 20.0,
-      "score": "0-1"
+      "time": "2026-11-29T21:39:42.944175+05:30",
+      "ticker": "KXEREDIVISIEGAME-26NOV29ZWOAZA-ZWO",
+      "outcome": "home",
+      "fill_price": 0.18,
+      "model_prob": 1.0,
+      "market_ask": 0.18,
+      "net_edge": 0.8,
+      "count": 125,
+      "fee": 2.5,
+      "clock": 22.0,
+      "score": "0-0"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.29
+    "avg_net_edge": 0.8
   }
 }
