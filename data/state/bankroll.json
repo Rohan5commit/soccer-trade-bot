@@ -1,15 +1,9 @@
 {
   "bankroll": 426.48,
-  "start_of_day": 451.48,
-  "session_start": "2026-11-29T23:09:54.578513+05:30",
-  "total_pnl": -25.0,
+  "start_of_day": 426.48,
+  "session_start": "2026-11-30T21:30:00.297200+05:30",
+  "total_pnl": 0.0,
   "sessions": [
-    {
-      "match": "Vitoria vs Fluminense",
-      "trades": 1,
-      "pnl": 8.84,
-      "time": "2026-11-07T06:26:21.924661+05:30"
-    },
     {
       "match": "Gimcheon Sangmu vs FC Anyang",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -25.0,
       "time": "2026-11-29T23:09:54.578649+05:30"
+    },
+    {
+      "match": "Odense vs Nordsjaelland",
+      "trades": 0,
+      "pnl": 0.0,
+      "time": "2026-11-30T21:30:00.297347+05:30"
     }
   ],
-  "last_updated": "2026-11-29T23:09:54.578527+05:30",
-  "last_match": "Zwolle vs Alkmaar"
+  "last_updated": "2026-11-30T21:30:00.297221+05:30",
+  "last_match": "Odense vs Nordsjaelland"
 }
