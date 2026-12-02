@@ -1,15 +1,9 @@
 {
   "bankroll": 426.48,
   "start_of_day": 426.48,
-  "session_start": "2026-11-30T21:30:00.297200+05:30",
+  "session_start": "2026-12-03T02:30:00.905558+05:30",
   "total_pnl": 0.0,
   "sessions": [
-    {
-      "match": "Gimcheon Sangmu vs FC Anyang",
-      "trades": 1,
-      "pnl": 27.0,
-      "time": "2026-11-07T14:57:24.314417+05:30"
-    },
     {
       "match": "Cagliari vs Frosinone",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 0,
       "pnl": 0.0,
       "time": "2026-11-30T21:30:00.297347+05:30"
+    },
+    {
+      "match": "Saint Louis vs Los Angeles F",
+      "trades": 0,
+      "pnl": 0.0,
+      "time": "2026-12-03T02:30:00.905643+05:30"
     }
   ],
-  "last_updated": "2026-11-30T21:30:00.297221+05:30",
-  "last_match": "Odense vs Nordsjaelland"
+  "last_updated": "2026-12-03T02:30:00.905568+05:30",
+  "last_match": "Saint Louis vs Los Angeles F"
 }
