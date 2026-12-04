@@ -1,15 +1,9 @@
 {
-  "bankroll": 485.52,
-  "start_of_day": 426.48,
-  "session_start": "2026-12-04T20:21:17.673140+05:30",
-  "total_pnl": 59.04,
+  "bankroll": 556.33,
+  "start_of_day": 485.52,
+  "session_start": "2026-12-05T03:07:26.210927+05:30",
+  "total_pnl": 70.81,
   "sessions": [
-    {
-      "match": "Beijing Guoan vs Chongqing Tonglianglong FC",
-      "trades": 1,
-      "pnl": 5.46,
-      "time": "2026-11-08T14:56:43.285439+05:30"
-    },
     {
       "match": "Heart of Midlothian vs Falkirk",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": 59.04,
       "time": "2026-12-04T20:21:17.673282+05:30"
+    },
+    {
+      "match": "Bologna vs Roma",
+      "trades": 1,
+      "pnl": 70.81,
+      "time": "2026-12-05T03:07:26.211074+05:30"
     }
   ],
-  "last_updated": "2026-12-04T20:21:17.673156+05:30",
-  "last_match": "Al-Khaleej vs Al-Ittihad"
+  "last_updated": "2026-12-05T03:07:26.210966+05:30",
+  "last_match": "Bologna vs Roma"
 }
