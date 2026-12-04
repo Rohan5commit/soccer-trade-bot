@@ -1,26 +1,26 @@
 {
-  "match": "Zwolle vs Alkmaar",
-  "time": "2026-11-29T23:09:54.579600+05:30",
+  "match": "Al-Khaleej vs Al-Ittihad",
+  "time": "2026-12-04T20:21:17.674321+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-11-29T21:39:42.944175+05:30",
-      "ticker": "KXEREDIVISIEGAME-26NOV29ZWOAZA-ZWO",
-      "outcome": "home",
-      "fill_price": 0.18,
-      "model_prob": 1.0,
-      "market_ask": 0.18,
-      "net_edge": 0.8,
-      "count": 125,
-      "fee": 2.5,
-      "clock": 22.0,
-      "score": "0-0"
+      "time": "2026-12-04T18:47:11.141266+05:30",
+      "ticker": "KXSAUDIPLGAME-26DEC04KHAITJ-TIE",
+      "outcome": "draw",
+      "fill_price": 0.26,
+      "model_prob": 0.8,
+      "market_ask": 0.26,
+      "net_edge": 0.52,
+      "count": 82,
+      "fee": 1.6400000000000001,
+      "clock": 20.0,
+      "score": "1-1"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.8
+    "avg_net_edge": 0.52
   }
 }

@@ -1,15 +1,9 @@
 {
-  "bankroll": 426.48,
+  "bankroll": 485.52,
   "start_of_day": 426.48,
-  "session_start": "2026-12-03T02:30:00.905558+05:30",
-  "total_pnl": 0.0,
+  "session_start": "2026-12-04T20:21:17.673140+05:30",
+  "total_pnl": 59.04,
   "sessions": [
-    {
-      "match": "Cagliari vs Frosinone",
-      "trades": 1,
-      "pnl": 36.4,
-      "time": "2026-11-07T21:25:51.801179+05:30"
-    },
     {
       "match": "Beijing Guoan vs Chongqing Tonglianglong FC",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 0,
       "pnl": 0.0,
       "time": "2026-12-03T02:30:00.905643+05:30"
+    },
+    {
+      "match": "Al-Khaleej vs Al-Ittihad",
+      "trades": 1,
+      "pnl": 59.04,
+      "time": "2026-12-04T20:21:17.673282+05:30"
     }
   ],
-  "last_updated": "2026-12-03T02:30:00.905568+05:30",
-  "last_match": "Saint Louis vs Los Angeles F"
+  "last_updated": "2026-12-04T20:21:17.673156+05:30",
+  "last_match": "Al-Khaleej vs Al-Ittihad"
 }
