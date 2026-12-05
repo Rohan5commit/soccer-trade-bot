@@ -1,15 +1,9 @@
 {
-  "bankroll": 527.98,
-  "start_of_day": 556.33,
-  "session_start": "2026-12-05T19:40:29.369771+05:30",
-  "total_pnl": -28.35,
+  "bankroll": 500.14,
+  "start_of_day": 527.98,
+  "session_start": "2026-12-06T02:53:26.572348+05:30",
+  "total_pnl": -27.84,
   "sessions": [
-    {
-      "match": "Mirassol vs Atletico Mineiro",
-      "trades": 1,
-      "pnl": -22.26,
-      "time": "2026-11-15T04:59:29.638327+05:30"
-    },
     {
       "match": "Moron vs Colegiales",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -28.35,
       "time": "2026-12-05T19:40:29.369885+05:30"
+    },
+    {
+      "match": "Zurich vs Lugano",
+      "trades": 1,
+      "pnl": -27.84,
+      "time": "2026-12-06T02:53:26.572464+05:30"
     }
   ],
-  "last_updated": "2026-12-05T19:40:29.369784+05:30",
-  "last_match": "Al-Fayha vs Al-Fateh"
+  "last_updated": "2026-12-06T02:53:26.572361+05:30",
+  "last_match": "Zurich vs Lugano"
 }
