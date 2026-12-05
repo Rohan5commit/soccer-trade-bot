@@ -1,15 +1,9 @@
 {
-  "bankroll": 556.33,
-  "start_of_day": 485.52,
-  "session_start": "2026-12-05T03:07:26.210927+05:30",
-  "total_pnl": 70.81,
+  "bankroll": 527.98,
+  "start_of_day": 556.33,
+  "session_start": "2026-12-05T19:40:29.369771+05:30",
+  "total_pnl": -28.35,
   "sessions": [
-    {
-      "match": "Heart of Midlothian vs Falkirk",
-      "trades": 1,
-      "pnl": 11.88,
-      "time": "2026-11-08T22:28:13.348576+05:30"
-    },
     {
       "match": "Mirassol vs Atletico Mineiro",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": 70.81,
       "time": "2026-12-05T03:07:26.211074+05:30"
+    },
+    {
+      "match": "Al-Fayha vs Al-Fateh",
+      "trades": 1,
+      "pnl": -28.35,
+      "time": "2026-12-05T19:40:29.369885+05:30"
     }
   ],
-  "last_updated": "2026-12-05T03:07:26.210966+05:30",
-  "last_match": "Bologna vs Roma"
+  "last_updated": "2026-12-05T19:40:29.369784+05:30",
+  "last_match": "Al-Fayha vs Al-Fateh"
 }
