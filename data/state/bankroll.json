@@ -1,15 +1,9 @@
 {
-  "bankroll": 473.89,
-  "start_of_day": 500.14,
-  "session_start": "2026-12-06T17:56:36.385927+05:30",
-  "total_pnl": -26.25,
+  "bankroll": 481.02,
+  "start_of_day": 473.89,
+  "session_start": "2026-12-07T03:09:19.614880+05:30",
+  "total_pnl": 7.13,
   "sessions": [
-    {
-      "match": "Flamengo vs Paranaense",
-      "trades": 0,
-      "pnl": 0.0,
-      "time": "2026-11-18T21:30:00.732405+05:30"
-    },
     {
       "match": "Coritiba vs Santos",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -26.25,
       "time": "2026-12-06T17:56:36.386049+05:30"
+    },
+    {
+      "match": "Milan vs Parma Calcio",
+      "trades": 1,
+      "pnl": 7.13,
+      "time": "2026-12-07T03:09:19.614993+05:30"
     }
   ],
-  "last_updated": "2026-12-06T17:56:36.385943+05:30",
-  "last_match": "Erzurum vs Kocaeli"
+  "last_updated": "2026-12-07T03:09:19.614894+05:30",
+  "last_match": "Milan vs Parma Calcio"
 }

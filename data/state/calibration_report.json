@@ -1,26 +1,26 @@
 {
-  "match": "Erzurum vs Kocaeli",
-  "time": "2026-12-06T17:56:36.386958+05:30",
+  "match": "Milan vs Parma Calcio",
+  "time": "2026-12-07T03:09:19.615775+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-12-06T16:24:38.423118+05:30",
-      "ticker": "KXSUPERLIGGAME-26DEC06ERZKOC-ERZ",
+      "time": "2026-12-07T01:39:32.962269+05:30",
+      "ticker": "KXSERIEAGAME-26DEC06ACMPAR-ACM",
       "outcome": "home",
-      "fill_price": 0.33,
+      "fill_price": 0.75,
       "model_prob": 1.0,
-      "market_ask": 0.33,
-      "net_edge": 0.6499999999999999,
-      "count": 75,
-      "fee": 1.5,
-      "clock": 23.0,
+      "market_ask": 0.75,
+      "net_edge": 0.23,
+      "count": 31,
+      "fee": 0.62,
+      "clock": 22.0,
       "score": "0-0"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.65
+    "avg_net_edge": 0.23
   }
 }
