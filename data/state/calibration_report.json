@@ -1,26 +1,26 @@
 {
-  "match": "Zurich vs Lugano",
-  "time": "2026-12-06T02:53:26.573228+05:30",
+  "match": "Erzurum vs Kocaeli",
+  "time": "2026-12-06T17:56:36.386958+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-12-06T01:25:09.779393+05:30",
-      "ticker": "KXSWISSLEAGUEGAME-26DEC05FCZLUG-FCZ",
+      "time": "2026-12-06T16:24:38.423118+05:30",
+      "ticker": "KXSUPERLIGGAME-26DEC06ERZKOC-ERZ",
       "outcome": "home",
-      "fill_price": 0.3,
+      "fill_price": 0.33,
       "model_prob": 1.0,
-      "market_ask": 0.3,
-      "net_edge": 0.6799999999999999,
-      "count": 87,
-      "fee": 1.74,
-      "clock": 22.0,
+      "market_ask": 0.33,
+      "net_edge": 0.6499999999999999,
+      "count": 75,
+      "fee": 1.5,
+      "clock": 23.0,
       "score": "0-0"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.68
+    "avg_net_edge": 0.65
   }
 }

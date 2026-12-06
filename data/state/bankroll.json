@@ -1,15 +1,9 @@
 {
-  "bankroll": 500.14,
-  "start_of_day": 527.98,
-  "session_start": "2026-12-06T02:53:26.572348+05:30",
-  "total_pnl": -27.84,
+  "bankroll": 473.89,
+  "start_of_day": 500.14,
+  "session_start": "2026-12-06T17:56:36.385927+05:30",
+  "total_pnl": -26.25,
   "sessions": [
-    {
-      "match": "Moron vs Colegiales",
-      "trades": 0,
-      "pnl": 0.0,
-      "time": "2026-11-15T21:30:00.206170+05:30"
-    },
     {
       "match": "Flamengo vs Paranaense",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -27.84,
       "time": "2026-12-06T02:53:26.572464+05:30"
+    },
+    {
+      "match": "Erzurum vs Kocaeli",
+      "trades": 1,
+      "pnl": -26.25,
+      "time": "2026-12-06T17:56:36.386049+05:30"
     }
   ],
-  "last_updated": "2026-12-06T02:53:26.572361+05:30",
-  "last_match": "Zurich vs Lugano"
+  "last_updated": "2026-12-06T17:56:36.385943+05:30",
+  "last_match": "Erzurum vs Kocaeli"
 }
