@@ -1,26 +1,26 @@
 {
-  "match": "Kasimpasa vs Goztepe Izmir",
-  "time": "2026-12-08T00:22:23.402146+05:30",
+  "match": "Viking vs Feyenoord",
+  "time": "2026-12-09T01:10:32.030253+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-12-07T22:53:23.433606+05:30",
-      "ticker": "KXSUPERLIGGAME-26DEC07KASGOZ-KAS",
+      "time": "2026-12-08T23:41:01.680481+05:30",
+      "ticker": "KXUCLGAME-26DEC08VIKFEY-VIK",
       "outcome": "home",
-      "fill_price": 0.35,
-      "model_prob": 1.0,
-      "market_ask": 0.35,
-      "net_edge": 0.63,
-      "count": 68,
-      "fee": 1.36,
-      "clock": 23.0,
-      "score": "0-0"
+      "fill_price": 0.72,
+      "model_prob": 0.8,
+      "market_ask": 0.72,
+      "net_edge": 0.06000000000000007,
+      "count": 31,
+      "fee": 0.62,
+      "clock": 24.0,
+      "score": "2-1"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.63
+    "avg_net_edge": 0.06
   }
 }

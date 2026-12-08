@@ -1,15 +1,9 @@
 {
-  "bankroll": 455.86,
-  "start_of_day": 481.02,
-  "session_start": "2026-12-08T00:22:23.400080+05:30",
-  "total_pnl": -25.16,
+  "bankroll": 463.92,
+  "start_of_day": 455.86,
+  "session_start": "2026-12-09T01:10:32.029408+05:30",
+  "total_pnl": 8.06,
   "sessions": [
-    {
-      "match": "Vasco da Gama vs Internacional",
-      "trades": 1,
-      "pnl": 9.57,
-      "time": "2026-11-20T05:59:54.974397+05:30"
-    },
     {
       "match": "Seattle vs Salt Lake",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -25.16,
       "time": "2026-12-08T00:22:23.400198+05:30"
+    },
+    {
+      "match": "Viking vs Feyenoord",
+      "trades": 1,
+      "pnl": 8.06,
+      "time": "2026-12-09T01:10:32.029495+05:30"
     }
   ],
-  "last_updated": "2026-12-08T00:22:23.400096+05:30",
-  "last_match": "Kasimpasa vs Goztepe Izmir"
+  "last_updated": "2026-12-09T01:10:32.029419+05:30",
+  "last_match": "Viking vs Feyenoord"
 }
