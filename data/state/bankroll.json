@@ -1,15 +1,9 @@
 {
   "bankroll": 463.92,
   "start_of_day": 463.92,
-  "session_start": "2026-12-09T21:30:00.293737+05:30",
+  "session_start": "2026-12-11T08:00:00.195441+05:30",
   "total_pnl": 0.0,
   "sessions": [
-    {
-      "match": "Al Ahli Saudi vs Al Nassr",
-      "trades": 1,
-      "pnl": -19.04,
-      "time": "2026-11-21T00:59:57.438438+05:30"
-    },
     {
       "match": "Puebla vs San Luis",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 0,
       "pnl": 0.0,
       "time": "2026-12-09T21:30:00.293847+05:30"
+    },
+    {
+      "match": "Cruz Azul vs Guadalajara",
+      "trades": 0,
+      "pnl": 0.0,
+      "time": "2026-12-11T08:00:00.195549+05:30"
     }
   ],
-  "last_updated": "2026-12-09T21:30:00.293751+05:30",
-  "last_match": "Lens vs Bodoe/Glimt"
+  "last_updated": "2026-12-11T08:00:00.195455+05:30",
+  "last_match": "Cruz Azul vs Guadalajara"
 }
