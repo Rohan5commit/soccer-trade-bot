@@ -1,15 +1,9 @@
 {
-  "bankroll": 463.92,
+  "bankroll": 470.82,
   "start_of_day": 463.92,
-  "session_start": "2026-12-11T08:00:00.195441+05:30",
-  "total_pnl": 0.0,
+  "session_start": "2026-12-11T19:06:18.610621+05:30",
+  "total_pnl": 6.9,
   "sessions": [
-    {
-      "match": "Puebla vs San Luis",
-      "trades": 1,
-      "pnl": -17.98,
-      "time": "2026-11-21T08:28:20.138810+05:30"
-    },
     {
       "match": "Amed vs Rizespor",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 0,
       "pnl": 0.0,
       "time": "2026-12-11T08:00:00.195549+05:30"
+    },
+    {
+      "match": "Al Qadsiah vs Al-Fateh",
+      "trades": 1,
+      "pnl": 6.9,
+      "time": "2026-12-11T19:06:18.610720+05:30"
     }
   ],
-  "last_updated": "2026-12-11T08:00:00.195455+05:30",
-  "last_match": "Cruz Azul vs Guadalajara"
+  "last_updated": "2026-12-11T19:06:18.610635+05:30",
+  "last_match": "Al Qadsiah vs Al-Fateh"
 }

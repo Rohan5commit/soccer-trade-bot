@@ -1,26 +1,26 @@
 {
-  "match": "Viking vs Feyenoord",
-  "time": "2026-12-09T01:10:32.030253+05:30",
+  "match": "Al Qadsiah vs Al-Fateh",
+  "time": "2026-12-11T19:06:18.611773+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-12-08T23:41:01.680481+05:30",
-      "ticker": "KXUCLGAME-26DEC08VIKFEY-VIK",
+      "time": "2026-12-11T17:34:01.676486+05:30",
+      "ticker": "KXSAUDIPLGAME-26DEC11QADFAT-QAD",
       "outcome": "home",
-      "fill_price": 0.72,
-      "model_prob": 0.8,
-      "market_ask": 0.72,
-      "net_edge": 0.06000000000000007,
-      "count": 31,
-      "fee": 0.62,
-      "clock": 24.0,
-      "score": "2-1"
+      "fill_price": 0.75,
+      "model_prob": 1.0,
+      "market_ask": 0.75,
+      "net_edge": 0.23,
+      "count": 30,
+      "fee": 0.6,
+      "clock": 22.0,
+      "score": "0-0"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.06
+    "avg_net_edge": 0.23
   }
 }
