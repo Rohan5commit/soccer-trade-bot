@@ -1,15 +1,9 @@
 {
-  "bankroll": 470.82,
-  "start_of_day": 463.92,
-  "session_start": "2026-12-11T19:06:18.610621+05:30",
-  "total_pnl": 6.9,
+  "bankroll": 488.46,
+  "start_of_day": 470.82,
+  "session_start": "2026-12-13T03:24:38.127641+05:30",
+  "total_pnl": 17.64,
   "sessions": [
-    {
-      "match": "Amed vs Rizespor",
-      "trades": 1,
-      "pnl": 19.08,
-      "time": "2026-11-21T20:24:46.558652+05:30"
-    },
     {
       "match": "Napoli vs Torino",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": 6.9,
       "time": "2026-12-11T19:06:18.610720+05:30"
+    },
+    {
+      "match": "Zwolle vs Excelsior",
+      "trades": 1,
+      "pnl": 17.64,
+      "time": "2026-12-13T03:24:38.127779+05:30"
     }
   ],
-  "last_updated": "2026-12-11T19:06:18.610635+05:30",
-  "last_match": "Al Qadsiah vs Al-Fateh"
+  "last_updated": "2026-12-13T03:24:38.127658+05:30",
+  "last_match": "Zwolle vs Excelsior"
 }

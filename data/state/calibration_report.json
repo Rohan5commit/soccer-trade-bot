@@ -1,26 +1,26 @@
 {
-  "match": "Al Qadsiah vs Al-Fateh",
-  "time": "2026-12-11T19:06:18.611773+05:30",
+  "match": "Zwolle vs Excelsior",
+  "time": "2026-12-13T03:24:38.128528+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-12-11T17:34:01.676486+05:30",
-      "ticker": "KXSAUDIPLGAME-26DEC11QADFAT-QAD",
-      "outcome": "home",
-      "fill_price": 0.75,
-      "model_prob": 1.0,
-      "market_ask": 0.75,
-      "net_edge": 0.23,
-      "count": 30,
-      "fee": 0.6,
-      "clock": 22.0,
-      "score": "0-0"
+      "time": "2026-12-13T01:54:16.139419+05:30",
+      "ticker": "KXEREDIVISIEGAME-26DEC12ZWOEXC-EXC",
+      "outcome": "away",
+      "fill_price": 0.56,
+      "model_prob": 0.8,
+      "market_ask": 0.56,
+      "net_edge": 0.22,
+      "count": 42,
+      "fee": 0.84,
+      "clock": 20.0,
+      "score": "0-1"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.23
+    "avg_net_edge": 0.22
   }
 }
