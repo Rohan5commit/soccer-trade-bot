@@ -1,15 +1,9 @@
 {
-  "bankroll": 488.46,
-  "start_of_day": 470.82,
-  "session_start": "2026-12-13T03:24:38.127641+05:30",
-  "total_pnl": 17.64,
+  "bankroll": 503.26,
+  "start_of_day": 488.46,
+  "session_start": "2026-12-13T17:58:39.224982+05:30",
+  "total_pnl": 14.8,
   "sessions": [
-    {
-      "match": "Napoli vs Torino",
-      "trades": 1,
-      "pnl": 11.02,
-      "time": "2026-11-22T03:09:48.901996+05:30"
-    },
     {
       "match": "BK Hacken vs Elfsborg",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": 17.64,
       "time": "2026-12-13T03:24:38.127779+05:30"
+    },
+    {
+      "match": "Kocaeli vs Genclerbirligi",
+      "trades": 1,
+      "pnl": 14.8,
+      "time": "2026-12-13T17:58:39.225091+05:30"
     }
   ],
-  "last_updated": "2026-12-13T03:24:38.127658+05:30",
-  "last_match": "Zwolle vs Excelsior"
+  "last_updated": "2026-12-13T17:58:39.224995+05:30",
+  "last_match": "Kocaeli vs Genclerbirligi"
 }
