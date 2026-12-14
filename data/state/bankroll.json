@@ -1,15 +1,9 @@
 {
-  "bankroll": 503.26,
-  "start_of_day": 488.46,
-  "session_start": "2026-12-13T17:58:39.224982+05:30",
-  "total_pnl": 14.8,
+  "bankroll": 541.02,
+  "start_of_day": 503.26,
+  "session_start": "2026-12-14T09:35:00.543167+05:30",
+  "total_pnl": 37.76,
   "sessions": [
-    {
-      "match": "BK Hacken vs Elfsborg",
-      "trades": 1,
-      "pnl": -19.32,
-      "time": "2026-11-22T20:23:32.582557+05:30"
-    },
     {
       "match": "Nashville vs Cincinnati",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": 14.8,
       "time": "2026-12-13T17:58:39.225091+05:30"
+    },
+    {
+      "match": "Guadalajara vs Cruz Azul",
+      "trades": 1,
+      "pnl": 37.76,
+      "time": "2026-12-14T09:35:00.543304+05:30"
     }
   ],
-  "last_updated": "2026-12-13T17:58:39.224995+05:30",
-  "last_match": "Kocaeli vs Genclerbirligi"
+  "last_updated": "2026-12-14T09:35:00.543187+05:30",
+  "last_match": "Guadalajara vs Cruz Azul"
 }
