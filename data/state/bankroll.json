@@ -1,15 +1,9 @@
 {
-  "bankroll": 541.02,
-  "start_of_day": 503.26,
-  "session_start": "2026-12-14T09:35:00.543167+05:30",
-  "total_pnl": 37.76,
+  "bankroll": 511.9,
+  "start_of_day": 541.02,
+  "session_start": "2026-12-17T00:23:23.306793+05:30",
+  "total_pnl": -29.12,
   "sessions": [
-    {
-      "match": "Nashville vs Cincinnati",
-      "trades": 0,
-      "pnl": 0.0,
-      "time": "2026-11-23T03:00:00.862957+05:30"
-    },
     {
       "match": "Hammarby vs Goteborg",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": 37.76,
       "time": "2026-12-14T09:35:00.543304+05:30"
+    },
+    {
+      "match": "Atromitos Athinon vs AEK Athens",
+      "trades": 1,
+      "pnl": -29.12,
+      "time": "2026-12-17T00:23:23.306932+05:30"
     }
   ],
-  "last_updated": "2026-12-14T09:35:00.543187+05:30",
-  "last_match": "Guadalajara vs Cruz Azul"
+  "last_updated": "2026-12-17T00:23:23.306808+05:30",
+  "last_match": "Atromitos Athinon vs AEK Athens"
 }
