@@ -1,15 +1,9 @@
 {
   "bankroll": 511.9,
-  "start_of_day": 541.02,
-  "session_start": "2026-12-17T00:23:23.306793+05:30",
-  "total_pnl": -29.12,
+  "start_of_day": 511.9,
+  "session_start": "2026-12-17T22:12:46.966641+05:30",
+  "total_pnl": 0.0,
   "sessions": [
-    {
-      "match": "Hammarby vs Goteborg",
-      "trades": 1,
-      "pnl": 3.2,
-      "time": "2026-11-24T01:20:45.848505+05:30"
-    },
     {
       "match": "Bodoe/Glimt vs LASK",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -29.12,
       "time": "2026-12-17T00:23:23.306932+05:30"
+    },
+    {
+      "match": "Al-Riyadh vs Al-Ittihad",
+      "trades": 0,
+      "pnl": 0.0,
+      "time": "2026-12-17T22:12:46.966772+05:30"
     }
   ],
-  "last_updated": "2026-12-17T00:23:23.306808+05:30",
-  "last_match": "Atromitos Athinon vs AEK Athens"
+  "last_updated": "2026-12-17T22:12:46.966658+05:30",
+  "last_match": "Al-Riyadh vs Al-Ittihad"
 }
