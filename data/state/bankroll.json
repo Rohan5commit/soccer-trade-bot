@@ -1,15 +1,9 @@
 {
   "bankroll": 511.9,
   "start_of_day": 511.9,
-  "session_start": "2026-12-17T22:12:46.966641+05:30",
+  "session_start": "2026-12-18T20:24:32.720443+05:30",
   "total_pnl": 0.0,
   "sessions": [
-    {
-      "match": "Bodoe/Glimt vs LASK",
-      "trades": 0,
-      "pnl": 0.0,
-      "time": "2026-11-24T21:30:00.528702+05:30"
-    },
     {
       "match": "San Jose vs Houston",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 0,
       "pnl": 0.0,
       "time": "2026-12-17T22:12:46.966772+05:30"
+    },
+    {
+      "match": "Al-Khaleej vs Diriyah Club",
+      "trades": 0,
+      "pnl": 0.0,
+      "time": "2026-12-18T20:24:32.720541+05:30"
     }
   ],
-  "last_updated": "2026-12-17T22:12:46.966658+05:30",
-  "last_match": "Al-Riyadh vs Al-Ittihad"
+  "last_updated": "2026-12-18T20:24:32.720454+05:30",
+  "last_match": "Al-Khaleej vs Diriyah Club"
 }
