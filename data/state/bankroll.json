@@ -1,15 +1,9 @@
 {
   "bankroll": 511.9,
   "start_of_day": 511.9,
-  "session_start": "2026-12-18T20:24:32.720443+05:30",
+  "session_start": "2026-12-19T00:22:49.275527+05:30",
   "total_pnl": 0.0,
   "sessions": [
-    {
-      "match": "San Jose vs Houston",
-      "trades": 0,
-      "pnl": 0.0,
-      "time": "2026-11-25T09:00:00.966313+05:30"
-    },
     {
       "match": "Atletico vs Viking",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 0,
       "pnl": 0.0,
       "time": "2026-12-18T20:24:32.720541+05:30"
+    },
+    {
+      "match": "Amed vs Goztepe Izmir",
+      "trades": 0,
+      "pnl": 0.0,
+      "time": "2026-12-19T00:22:49.275613+05:30"
     }
   ],
-  "last_updated": "2026-12-18T20:24:32.720454+05:30",
-  "last_match": "Al-Khaleej vs Diriyah Club"
+  "last_updated": "2026-12-19T00:22:49.275537+05:30",
+  "last_match": "Amed vs Goztepe Izmir"
 }
