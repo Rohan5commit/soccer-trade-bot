@@ -1,15 +1,9 @@
 {
-  "bankroll": 511.9,
+  "bankroll": 522.63,
   "start_of_day": 511.9,
-  "session_start": "2026-12-19T00:22:49.275527+05:30",
-  "total_pnl": 0.0,
+  "session_start": "2026-12-19T17:55:52.843525+05:30",
+  "total_pnl": 10.73,
   "sessions": [
-    {
-      "match": "Atletico vs Viking",
-      "trades": 0,
-      "pnl": 0.0,
-      "time": "2026-11-26T03:22:44.774077+05:30"
-    },
     {
       "match": "Monterrey vs America",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 0,
       "pnl": 0.0,
       "time": "2026-12-19T00:22:49.275613+05:30"
+    },
+    {
+      "match": "Konyaspor vs Eyupspor",
+      "trades": 1,
+      "pnl": 10.73,
+      "time": "2026-12-19T17:55:52.843657+05:30"
     }
   ],
-  "last_updated": "2026-12-19T00:22:49.275537+05:30",
-  "last_match": "Amed vs Goztepe Izmir"
+  "last_updated": "2026-12-19T17:55:52.843540+05:30",
+  "last_match": "Konyaspor vs Eyupspor"
 }
