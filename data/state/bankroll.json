@@ -1,15 +1,9 @@
 {
-  "bankroll": 522.63,
-  "start_of_day": 511.9,
-  "session_start": "2026-12-19T17:55:52.843525+05:30",
-  "total_pnl": 10.73,
+  "bankroll": 495.75,
+  "start_of_day": 522.63,
+  "session_start": "2026-12-19T22:53:39.312670+05:30",
+  "total_pnl": -26.88,
   "sessions": [
-    {
-      "match": "Monterrey vs America",
-      "trades": 0,
-      "pnl": 0.0,
-      "time": "2026-11-26T09:00:00.495986+05:30"
-    },
     {
       "match": "Al-Fateh vs Al-Riyadh",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": 10.73,
       "time": "2026-12-19T17:55:52.843657+05:30"
+    },
+    {
+      "match": "Excelsior vs Alkmaar",
+      "trades": 1,
+      "pnl": -26.88,
+      "time": "2026-12-19T22:53:39.312815+05:30"
     }
   ],
-  "last_updated": "2026-12-19T17:55:52.843540+05:30",
-  "last_match": "Konyaspor vs Eyupspor"
+  "last_updated": "2026-12-19T22:53:39.312690+05:30",
+  "last_match": "Excelsior vs Alkmaar"
 }
