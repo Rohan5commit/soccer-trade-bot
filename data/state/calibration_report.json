@@ -1,26 +1,26 @@
 {
-  "match": "Excelsior vs Alkmaar",
-  "time": "2026-12-19T22:53:39.313788+05:30",
+  "match": "Genclerbirligi vs Corum",
+  "time": "2026-12-20T17:57:20.080615+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-12-19T21:21:58.998308+05:30",
-      "ticker": "KXEREDIVISIEGAME-26DEC19EXCAZA-EXC",
+      "time": "2026-12-20T16:24:30.202273+05:30",
+      "ticker": "KXSUPERLIGGAME-26DEC20GENCOR-GEN",
       "outcome": "home",
-      "fill_price": 0.46,
+      "fill_price": 0.35,
       "model_prob": 0.8,
-      "market_ask": 0.46,
-      "net_edge": 0.32,
-      "count": 56,
-      "fee": 1.12,
-      "clock": 21.0,
+      "market_ask": 0.35,
+      "net_edge": 0.43000000000000005,
+      "count": 70,
+      "fee": 1.4000000000000001,
+      "clock": 20.0,
       "score": "1-0"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.32
+    "avg_net_edge": 0.43
   }
 }
