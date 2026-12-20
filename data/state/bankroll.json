@@ -1,15 +1,9 @@
 {
-  "bankroll": 539.85,
-  "start_of_day": 495.75,
-  "session_start": "2026-12-20T17:57:20.079871+05:30",
-  "total_pnl": 44.1,
+  "bankroll": 511.56,
+  "start_of_day": 539.85,
+  "session_start": "2026-12-21T00:22:57.429852+05:30",
+  "total_pnl": -28.29,
   "sessions": [
-    {
-      "match": "Crystal Palace vs Real Sociedad",
-      "trades": 1,
-      "pnl": 24.64,
-      "time": "2026-11-27T03:25:29.837190+05:30"
-    },
     {
       "match": "Al Qadsiah vs Al-Fayha",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": 44.1,
       "time": "2026-12-20T17:57:20.079946+05:30"
+    },
+    {
+      "match": "Genoa vs Udinese",
+      "trades": 1,
+      "pnl": -28.29,
+      "time": "2026-12-21T00:22:57.430007+05:30"
     }
   ],
-  "last_updated": "2026-12-20T17:57:20.079881+05:30",
-  "last_match": "Genclerbirligi vs Corum"
+  "last_updated": "2026-12-21T00:22:57.429871+05:30",
+  "last_match": "Genoa vs Udinese"
 }
