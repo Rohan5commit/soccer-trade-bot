@@ -1,15 +1,9 @@
 {
-  "bankroll": 511.56,
-  "start_of_day": 539.85,
-  "session_start": "2026-12-21T00:22:57.429852+05:30",
-  "total_pnl": -28.29,
+  "bankroll": 485.29,
+  "start_of_day": 511.56,
+  "session_start": "2026-12-24T01:30:01.105422+05:30",
+  "total_pnl": -26.27,
   "sessions": [
-    {
-      "match": "Al Qadsiah vs Al-Fayha",
-      "trades": 1,
-      "pnl": 5.72,
-      "time": "2026-11-27T21:44:51.177011+05:30"
-    },
     {
       "match": "Fluminense vs Cruzeiro",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -28.29,
       "time": "2026-12-21T00:22:57.430007+05:30"
+    },
+    {
+      "match": "Olympiacos vs AEK Athens",
+      "trades": 1,
+      "pnl": -26.27,
+      "time": "2026-12-24T01:30:01.105597+05:30"
     }
   ],
-  "last_updated": "2026-12-21T00:22:57.429871+05:30",
-  "last_match": "Genoa vs Udinese"
+  "last_updated": "2026-12-24T01:30:01.105435+05:30",
+  "last_match": "Olympiacos vs AEK Athens"
 }
