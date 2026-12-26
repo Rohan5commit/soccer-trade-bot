@@ -1,26 +1,26 @@
 {
-  "match": "Olympiacos vs AEK Athens",
-  "time": "2026-12-24T01:30:01.107101+05:30",
+  "match": "Celtic vs Motherwell",
+  "time": "2026-12-26T22:24:02.440329+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-12-23T23:51:08.847751+05:30",
-      "ticker": "KXSLGREECEGAME-26DEC23OLYAEK-OLY",
+      "time": "2026-12-26T20:52:39.499793+05:30",
+      "ticker": "KXSCOTTISHPREMGAME-26DEC26CELMOT-CEL",
       "outcome": "home",
-      "fill_price": 0.69,
-      "model_prob": 0.8,
-      "market_ask": 0.69,
-      "net_edge": 0.0900000000000001,
-      "count": 37,
-      "fee": 0.74,
-      "clock": 20.0,
-      "score": "1-0"
+      "fill_price": 0.79,
+      "model_prob": 1.0,
+      "market_ask": 0.79,
+      "net_edge": 0.18999999999999997,
+      "count": 30,
+      "fee": 0.6,
+      "clock": 22.0,
+      "score": "0-0"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.09
+    "avg_net_edge": 0.19
   }
 }

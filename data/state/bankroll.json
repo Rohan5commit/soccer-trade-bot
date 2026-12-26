@@ -1,15 +1,9 @@
 {
-  "bankroll": 485.29,
-  "start_of_day": 511.56,
-  "session_start": "2026-12-24T01:30:01.105422+05:30",
-  "total_pnl": -26.27,
+  "bankroll": 460.99,
+  "start_of_day": 485.29,
+  "session_start": "2026-12-26T22:24:02.439304+05:30",
+  "total_pnl": -24.3,
   "sessions": [
-    {
-      "match": "Fluminense vs Cruzeiro",
-      "trades": 1,
-      "pnl": 26.08,
-      "time": "2026-11-28T06:27:48.588988+05:30"
-    },
     {
       "match": "Samsunspor vs Genclerbirligi",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -26.27,
       "time": "2026-12-24T01:30:01.105597+05:30"
+    },
+    {
+      "match": "Celtic vs Motherwell",
+      "trades": 1,
+      "pnl": -24.3,
+      "time": "2026-12-26T22:24:02.439428+05:30"
     }
   ],
-  "last_updated": "2026-12-24T01:30:01.105435+05:30",
-  "last_match": "Olympiacos vs AEK Athens"
+  "last_updated": "2026-12-26T22:24:02.439324+05:30",
+  "last_match": "Celtic vs Motherwell"
 }
