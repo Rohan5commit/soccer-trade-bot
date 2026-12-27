@@ -1,26 +1,26 @@
 {
-  "match": "Celtic vs Motherwell",
-  "time": "2026-12-26T22:24:02.440329+05:30",
+  "match": "Heart of Midlothian vs Hibernian",
+  "time": "2026-12-27T19:25:28.032765+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-12-26T20:52:39.499793+05:30",
-      "ticker": "KXSCOTTISHPREMGAME-26DEC26CELMOT-CEL",
+      "time": "2026-12-27T17:53:23.772499+05:30",
+      "ticker": "KXSCOTTISHPREMGAME-26DEC27HOMHIB-HOM",
       "outcome": "home",
-      "fill_price": 0.79,
+      "fill_price": 0.64,
       "model_prob": 1.0,
-      "market_ask": 0.79,
-      "net_edge": 0.18999999999999997,
-      "count": 30,
-      "fee": 0.6,
-      "clock": 22.0,
+      "market_ask": 0.64,
+      "net_edge": 0.33999999999999997,
+      "count": 36,
+      "fee": 0.72,
+      "clock": 21.0,
       "score": "0-0"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.19
+    "avg_net_edge": 0.34
   }
 }

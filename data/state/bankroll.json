@@ -1,15 +1,9 @@
 {
-  "bankroll": 460.99,
-  "start_of_day": 485.29,
-  "session_start": "2026-12-26T22:24:02.439304+05:30",
-  "total_pnl": -24.3,
+  "bankroll": 473.23,
+  "start_of_day": 460.99,
+  "session_start": "2026-12-27T19:25:28.031173+05:30",
+  "total_pnl": 12.24,
   "sessions": [
-    {
-      "match": "Samsunspor vs Genclerbirligi",
-      "trades": 0,
-      "pnl": 0.0,
-      "time": "2026-11-28T20:24:44.139254+05:30"
-    },
     {
       "match": "Charlotte vs Chicago Fire",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -24.3,
       "time": "2026-12-26T22:24:02.439428+05:30"
+    },
+    {
+      "match": "Heart of Midlothian vs Hibernian",
+      "trades": 1,
+      "pnl": 12.24,
+      "time": "2026-12-27T19:25:28.031287+05:30"
     }
   ],
-  "last_updated": "2026-12-26T22:24:02.439324+05:30",
-  "last_match": "Celtic vs Motherwell"
+  "last_updated": "2026-12-27T19:25:28.031188+05:30",
+  "last_match": "Heart of Midlothian vs Hibernian"
 }
