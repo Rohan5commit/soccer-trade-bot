@@ -1,15 +1,9 @@
 {
   "bankroll": 448.11,
-  "start_of_day": 473.23,
-  "session_start": "2026-12-31T03:08:20.935103+05:30",
-  "total_pnl": -25.12,
+  "start_of_day": 448.11,
+  "session_start": "2026-12-31T21:30:00.073310+05:30",
+  "total_pnl": 0.0,
   "sessions": [
-    {
-      "match": "Corum vs Kocaeli",
-      "trades": 1,
-      "pnl": 21.07,
-      "time": "2026-11-29T17:57:48.674277+05:30"
-    },
     {
       "match": "Zwolle vs Alkmaar",
       "trades": 1,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -25.12,
       "time": "2026-12-31T03:08:20.935194+05:30"
+    },
+    {
+      "match": "Al-Ittifaq vs Al-Fayha",
+      "trades": 0,
+      "pnl": 0.0,
+      "time": "2026-12-31T21:30:00.073405+05:30"
     }
   ],
-  "last_updated": "2026-12-31T03:08:20.935115+05:30",
-  "last_match": "Aberdeen vs Motherwell"
+  "last_updated": "2026-12-31T21:30:00.073325+05:30",
+  "last_match": "Al-Ittifaq vs Al-Fayha"
 }
