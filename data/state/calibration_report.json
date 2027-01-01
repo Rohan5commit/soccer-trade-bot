@@ -1,19 +1,19 @@
 {
-  "match": "Aberdeen vs Motherwell",
-  "time": "2026-12-31T03:08:21.028250+05:30",
+  "match": "NEOM SC vs Al Ahli Saudi",
+  "time": "2027-01-01T21:26:55.711444+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2026-12-31T01:37:17.446520+05:30",
-      "ticker": "KXSCOTTISHPREMGAME-26DEC30ABEMOT-MOT",
+      "time": "2027-01-01T19:51:23.293333+05:30",
+      "ticker": "KXSAUDIPLGAME-27JAN01NEOAAS-AAS",
       "outcome": "away",
-      "fill_price": 0.15,
+      "fill_price": 0.73,
       "model_prob": 0.8,
-      "market_ask": 0.15,
-      "net_edge": 0.64,
-      "count": 157,
-      "fee": 1.57,
+      "market_ask": 0.73,
+      "net_edge": 0.05000000000000006,
+      "count": 30,
+      "fee": 0.6,
       "clock": 20.0,
       "score": "0-1"
     }
@@ -21,6 +21,6 @@
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.64
+    "avg_net_edge": 0.05
   }
 }

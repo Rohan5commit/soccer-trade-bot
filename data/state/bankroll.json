@@ -1,15 +1,9 @@
 {
-  "bankroll": 448.11,
+  "bankroll": 425.61,
   "start_of_day": 448.11,
-  "session_start": "2026-12-31T21:30:00.073310+05:30",
-  "total_pnl": 0.0,
+  "session_start": "2027-01-01T21:26:55.710525+05:30",
+  "total_pnl": -22.5,
   "sessions": [
-    {
-      "match": "Zwolle vs Alkmaar",
-      "trades": 1,
-      "pnl": -25.0,
-      "time": "2026-11-29T23:09:54.578649+05:30"
-    },
     {
       "match": "Odense vs Nordsjaelland",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 0,
       "pnl": 0.0,
       "time": "2026-12-31T21:30:00.073405+05:30"
+    },
+    {
+      "match": "NEOM SC vs Al Ahli Saudi",
+      "trades": 1,
+      "pnl": -22.5,
+      "time": "2027-01-01T21:26:55.710628+05:30"
     }
   ],
-  "last_updated": "2026-12-31T21:30:00.073325+05:30",
-  "last_match": "Al-Ittifaq vs Al-Fayha"
+  "last_updated": "2027-01-01T21:26:55.710538+05:30",
+  "last_match": "NEOM SC vs Al Ahli Saudi"
 }
