@@ -1,26 +1,26 @@
 {
-  "match": "NEOM SC vs Al Ahli Saudi",
-  "time": "2027-01-01T21:26:55.711444+05:30",
+  "match": "Cagliari vs Genoa",
+  "time": "2027-01-02T18:55:38.400407+05:30",
   "liquidity_buffer": 0.7,
   "orderbook_depth": 20,
   "trades": [
     {
-      "time": "2027-01-01T19:51:23.293333+05:30",
-      "ticker": "KXSAUDIPLGAME-27JAN01NEOAAS-AAS",
-      "outcome": "away",
-      "fill_price": 0.73,
-      "model_prob": 0.8,
-      "market_ask": 0.73,
-      "net_edge": 0.05000000000000006,
-      "count": 30,
-      "fee": 0.6,
-      "clock": 20.0,
-      "score": "0-1"
+      "time": "2027-01-02T17:25:06.753632+05:30",
+      "ticker": "KXSERIEAGAME-27JAN02CAGGEN-CAG",
+      "outcome": "home",
+      "fill_price": 0.35,
+      "model_prob": 1.0,
+      "market_ask": 0.35,
+      "net_edge": 0.63,
+      "count": 60,
+      "fee": 1.2,
+      "clock": 22.0,
+      "score": "0-0"
     }
   ],
   "summary": {
     "total_trades": 1,
     "avg_fill_vs_ask": 0.0,
-    "avg_net_edge": 0.05
+    "avg_net_edge": 0.63
   }
 }

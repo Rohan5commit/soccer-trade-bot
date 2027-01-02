@@ -1,15 +1,9 @@
 {
-  "bankroll": 425.61,
-  "start_of_day": 448.11,
-  "session_start": "2027-01-01T21:26:55.710525+05:30",
-  "total_pnl": -22.5,
+  "bankroll": 463.41,
+  "start_of_day": 425.61,
+  "session_start": "2027-01-02T18:55:38.399658+05:30",
+  "total_pnl": 37.8,
   "sessions": [
-    {
-      "match": "Odense vs Nordsjaelland",
-      "trades": 0,
-      "pnl": 0.0,
-      "time": "2026-11-30T21:30:00.297347+05:30"
-    },
     {
       "match": "Saint Louis vs Los Angeles F",
       "trades": 0,
@@ -183,8 +177,14 @@
       "trades": 1,
       "pnl": -22.5,
       "time": "2027-01-01T21:26:55.710628+05:30"
+    },
+    {
+      "match": "Cagliari vs Genoa",
+      "trades": 1,
+      "pnl": 37.8,
+      "time": "2027-01-02T18:55:38.399736+05:30"
     }
   ],
-  "last_updated": "2027-01-01T21:26:55.710538+05:30",
-  "last_match": "NEOM SC vs Al Ahli Saudi"
+  "last_updated": "2027-01-02T18:55:38.399670+05:30",
+  "last_match": "Cagliari vs Genoa"
 }
